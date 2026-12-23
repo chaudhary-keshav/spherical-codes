@@ -60,6 +60,12 @@ python3 upload.py --credit "Your Name, 2026" # send the better answers to the ta
 | `upload.py` | the only program here that sends anything, and only after you typed your email address |
 | `codes/D_N.txt` | N points in D dimensions, one point per line |
 
+## Licence
+
+[MIT](LICENSE): you may use everything here, as long as you keep the copyright line. The 34 answers started from the best
+known ones in the table. So if you use them, please also cite the table's
+[data set](https://dspace.mit.edu/handle/1721.1/153543).
+
 ## The 34 answers
 
 "In the table" is the value at the time above, before our upload.
