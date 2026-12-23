@@ -1,7 +1,9 @@
 """Upload the answers in codes/ that are better than the table right now. You start this yourself, once.
 
-    python3 upload.py --dry-run     show what would be sent, send nothing
-    python3 upload.py               ask for your email address, then send
+    python3 upload.py --credit "Your Name, 2026" --dry-run     show what would be sent, send nothing
+    python3 upload.py --credit "Your Name, 2026"               ask for your email address, then send
+
+The credit is the line that the table shows next to your answers. If a program or an AI model found them, say so there.
 
 https://spherical-codes.org asks for the address so that its owner can contact you, and says it is not shown publicly.
 The address is not saved. The link to the result is private; it is written to data/upload.txt, which git ignores.
@@ -17,8 +19,6 @@ import zipfile
 
 import check
 import run
-
-CREDIT = "Keshav Chaudhary, 2026, found by the AI model Claude Opus 5.6 (Anthropic)"
 
 
 def better_now():
@@ -49,7 +49,7 @@ def send(site, fields, archive):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--credit", default=CREDIT)
+    p.add_argument("--credit", required=True, help="the line that the table shows next to your answers")
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--site", default=run.SITE, help=argparse.SUPPRESS)
     a = p.parse_args()

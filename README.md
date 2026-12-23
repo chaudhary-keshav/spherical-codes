@@ -45,7 +45,7 @@ python3 check.py 6 200 codes/6_200.txt       # check one file exactly, without t
 python3 run.py 6,200                         # try to improve one entry: dimensions,points
 python3 run.py --random 80 --seed 20261224   # a random sample, about 10 minutes
 python3 polish.py codes/6_200.txt out.txt    # the last digits
-python3 upload.py                            # send the better answers to the table; asks for your email address first
+python3 upload.py --credit "Your Name, 2026" # send the better answers to the table; asks for your email address first
 ```
 
 `run.py` downloads one small file for each entry. For the whole table, please use its
