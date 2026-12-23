@@ -74,8 +74,9 @@ def main():
             d, n = map(int, f.stem.split("_"))
             points = check.points(f, d)
             value, record = check.largest_cosine(points)[0], listed(best, d, n)
+            assert len(points) == n
             print(f"{n:4} points in {d:2} dimensions: list {record / 1e12:.12f}, ours {value / 1e12:.12f}",
-                  "BETTER" if value < record and len(points) == n else "not better any more")
+                  "BETTER" if value < record else "IS THE RECORD" if value == record else "beaten by someone")
         return
     subprocess.run(["c++", "-std=c++17", "-O3", "-ffast-math", "-mcpu=native", HERE / "search.cpp", "-o", SEARCH], check=True)
     entries = [tuple(map(int, x.split(","))) for x in a.entries]

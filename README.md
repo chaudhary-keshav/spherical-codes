@@ -10,7 +10,7 @@ decimal places count.
 
 ## Result, 24 December 2026, 03:29 IST
 
-**34 answers that are better than the best known ones in the table.** They were found by the AI model Claude Opus 5.6
+**34 answers that were better than the best known ones in the table. The table has accepted all of them.** They were found by the AI model Claude Opus 5.6
 (Anthropic), in a session run by Keshav Chaudhary on a MacBook with an M4 chip.
 
 - 80 entries (4 to 10 dimensions, 100 to 400 points) were drawn at random before any result was known. Each got 30 seconds
@@ -29,7 +29,8 @@ decimal places count.
   code with the search. An independent audit with its own exact program confirmed the first 35, before the last digits
   were polished.
 - **Control:** for five sizes where the known answer is proven to be the best possible, the same method found nothing.
-- **Not uploaded yet.** So the owner of the list has not confirmed them.
+- **Accepted by the table** on 24 December 2026, 03:32 IST. Its own check said: 34 accepted, 0 not improving, 0 invalid. The
+  credit line still waits for the owner's review.
 - **The method is not new.** It is a known one: monotonic basin hopping with an overlap penalty. Only the answers are new.
 - **Not proven:** that these answers are the best possible, or that nobody else has better ones that are not published. The
   table is improved almost every day, so they can be beaten soon.
@@ -61,9 +62,9 @@ python3 upload.py                            # send the better answers to the ta
 
 ## The 34 answers
 
-"In the table" is the value at the time above.
+"In the table" is the value at the time above, before our upload.
 
-| Points | Dimensions | In the table | Ours | Gain |
+| Points | Dimensions | In the table before | Ours | Gain |
 |---|---|---|---|---|
 | 373 | 8 | 0.610994782993 | 0.610866046430 | 1.3e-04 |
 | 359 | 9 | 0.543371187376 | 0.543285552636 | 8.6e-05 |
